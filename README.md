@@ -3,6 +3,8 @@
 App rasmi **Stegoland Indoor Playground** & **Jasmine Cafe**, Pasir Tumboh, Kota Bharu, Kelantan.
 Dibina semula dari kosong dengan **Flutter** (Android, iOS & Web/PWA).
 
+> Repo ini juga mengandungi **Stego HR** (sistem HR staf Stegoland & Jasmine Cafe) dalam folder [`hr/`](hr/README.md) — app Flutter berasingan dengan backend Supabase sendiri.
+
 ## Ciri utama
 
 | Bahagian | Apa yang boleh dibuat |

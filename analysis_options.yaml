@@ -15,6 +15,8 @@ analyzer:
     - android/**
     - ios/**
     - web/**
+    - flutter/**   # SDK downloaded by scripts/vercel-install.sh
+    - hr/**        # Stego HR is a separate Flutter app with its own analysis
 
 linter:
   # The lint rules applied to this project can be customized in the
@@ -37,6 +39,3 @@ linter:
 formatter:
   page_width: 120
 
-analyzer:
-  exclude:
-    - flutter/**

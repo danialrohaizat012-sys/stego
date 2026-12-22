@@ -1,0 +1,46 @@
+{
+    "name": "Stego HR",
+    "short_name": "Stego HR",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0F2C7E",
+    "theme_color": "#0F2C7E",
+    "description": "Stego HR: kehadiran, cuti, tuntutan dan gaji.",
+    "orientation": "portrait",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "id": "/",
+    "scope": "/",
+    "lang": "ms",
+    "dir": "ltr",
+    "categories": [
+        "business",
+        "productivity"
+    ],
+    "display_override": [
+        "standalone"
+    ]
+}
